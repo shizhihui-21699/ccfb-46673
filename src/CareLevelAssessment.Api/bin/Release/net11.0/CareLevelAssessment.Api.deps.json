@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CareLevelAssessment.Api/1.0.0": {
+        "dependencies": {
+          "CareLevelAssessment": "1.0.0"
+        },
+        "runtime": {
+          "CareLevelAssessment.Api.dll": {}
+        }
+      },
+      "CareLevelAssessment/1.0.0": {
+        "runtime": {
+          "CareLevelAssessment.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CareLevelAssessment.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CareLevelAssessment/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

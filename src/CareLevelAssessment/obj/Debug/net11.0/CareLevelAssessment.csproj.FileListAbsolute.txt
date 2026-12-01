@@ -1,0 +1,13 @@
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/bin/Debug/net11.0/CareLevelAssessment.deps.json
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/bin/Debug/net11.0/CareLevelAssessment.dll
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/bin/Debug/net11.0/CareLevelAssessment.pdb
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.AssemblyInfoInputs.cache
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.AssemblyInfo.cs
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.csproj.CoreCompileInputs.cache
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.sourcelink.json
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.dll
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/refint/CareLevelAssessment.dll
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLevelAssessment.pdb
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/ref/CareLevelAssessment.dll
+/Users/shizhihui/ccfb/runs/46673/workspace/src/CareLevelAssessment/obj/Debug/net11.0/CareLeve.EE8CCC1C.Up2Date

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CareLevelAssessment.Api/CareLevelAssessment.Api.csproj" />
+    <Project Path="src/CareLevelAssessment/CareLevelAssessment.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CareLevelAssessment.Tests/CareLevelAssessment.Tests.csproj" />
+  </Folder>
+</Solution>
